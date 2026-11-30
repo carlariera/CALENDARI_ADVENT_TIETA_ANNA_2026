@@ -1,0 +1,17 @@
+24 DIES, MIL RECORDS
+1. Descomprimeix el ZIP. Crea un compte a https://github.com i un repositori públic nou.
+2. Puja index.html, contingut.json i la carpeta dies a l'arrel del repositori (Add file > Upload files). Confirma amb Commit changes.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save. Espera que aparegui l'enllaç publicat.
+4. Cada dia, obre la carpeta dies/01 (o la corresponent) i puja les fotos amb noms senzills, per exemple foto1.jpg. Edita contingut.json amb la icona del llapis. Substitueix "dies": {} per, per exemple:
+  "dies": {
+    "1": {
+      "titol": "Portugal",
+      "text": "Els nostres records de Portugal",
+      "fotos": ["dies/01/foto1.jpg", "dies/01/foto2.jpg"],
+      "videos": []
+    }
+  }
+Per afegir més dies, separa els blocs amb comes. Els noms i extensions han de coincidir exactament. Pots afegir "zip": "dies/01/fotos.zip" si has pujat aquest ZIP. Per a vídeos MP4, posa les rutes a videos. Per a vídeos externs, usa "videoExtern": "URL" i opcionalment "descarregaExtern": "URL". No cal omplir tots els camps.
+5. El calendari obre cada dia automàticament segons l'hora de Barcelona. Els dies sense contingut mostren un avís. Per provar-lo abans de desembre, canvia temporalment any a 2025 i després torna a 2026.
+6. La tieta pot obrir l'enllaç a Chrome Android i afegir-lo a la pantalla d'inici des del menú.
+IMPORTANT: repositori públic; les dates no són protecció de privacitat. Per pujades via navegador, mantén cada fitxer per sota de 25 MB. Per a vídeos grans, usa un enllaç extern amb permisos adequats. Les descàrregues externes depenen del proveïdor. La web necessita connexió a internet. No s'ha publicat ni provat en un Android real.
