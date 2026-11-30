@@ -1,7 +1,18 @@
 {
-  "titol": "24 dies, mil records",
+  "titol": "24 DIES, MIL RECORDS",
   "subtitol": "Un Nadal per reviure els nostres viatges",
-  "dedicatoria": "Aquest Nadal vull regalar-te una cosa que no es pot embolicar: els nostres records. Durant 24 dies, obrirem petites finestres al passat per reviure llocs, aventures, rialles i moments que hem compartit.",
+  "dedicatoria": "Aquest Nadal volem regalar-te una cosa que no es pot embolicar: els nostres records. Durant 24 dies podràs obrir petites finestres al passat per reviure llocs, aventures, rialles i moments que hem compartit.",
   "any": 2026,
-  "dies": {}
+  "dies": {
+    "1": {
+      "titol": "Portugal",
+      "text": "Avui comencem recordant el nostre viatge a Portugal."
+      "fotos": [
+        "dies/01/carta",
+        "dies/01/puma.jpeg",
+        "dies/01/nostre.jpg"
+      ],
+      "videos": []
+    }
+  }
 }
