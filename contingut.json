@@ -5,14 +5,65 @@
   "any": 2026,
   "dies": {
     "1": {
-      "titol": "Portugal",
-      "text": "Avui comencem recordant el nostre viatge a Portugal.",
+      "titol": "Amsterdam · 2010 · Part 1",
+      "text": "Aquí va començar tot! L'any 2010, la Carla i tu, juntament amb la tieta Rosa i la tieta Maria, vam posar rumb a Amsterdam, sense saber que aquell viatge seria el tret de sortida de molts altres que vindrien després. El començament d'una tradició que ens ha regalat moltíssims moments i records plegats.",
       "fotos": [
-        "dies/01/carta.png",
-        "dies/01/puma.jpeg",
-        "dies/01/nostre.jpg"
-      ],
+        "dies/01/AMS1.JPG",
+        "dies/01/AMS2.JPG",
+        "dies/01/AMS3.JPG",
+        "dies/01/AMS4.JPG",
+        "dies/01/AMS5.JPG",
+        "dies/01/AMS6.JPG",
+        "dies/01/AMS7.JPG",
+        "dies/01/AMS8.JPG",
+        "dies/01/AMS9.JPG",
+        "dies/01/AMS10.JPG",
+        "dies/01/AMS11.JPG",
+        "dies/01/AMS12.JPG",
+        "dies/01/AMS13.JPG",
+        "dies/01/AMS14.JPG",
+        "dies/01/AMS15.JPG",
+        "dies/01/AMS16.JPG",
+        "dies/01/AMS17.JPG",
+        "dies/01/AMS18.JPG",
+        "dies/01/AMS19.JPG",
+        "dies/01/AMS20.JPG",
+        "dies/01/AMS21.JPG",
+        "dies/01/AMS22.JPG",
+        "dies/01/AMS23.JPG",
+        "dies/01/AMS24.JPG"
+        ],
       "videos": []
     }
+    "2": {
+      "titol": "Amsterdam · 2010 · Part 2",
+      "text": "Aquell apartament tan xulo al centre d'Amsterdam, les llargues passejades pels canals, el famós Barrio Rojo, els museus, la casa d'Anna Frank... Avui tornem a reviure una mica més d'aquella primera aventura que va ser l'inici de tantes altres.",
+      "fotos": [
+        "dies/01/AMS25.JPG",
+        "dies/01/AMS26.JPG",
+        "dies/01/AMS27.JPG",
+        "dies/01/AMS28.JPG",
+        "dies/01/AMS29.JPG",
+        "dies/01/AMS30.JPG",
+        "dies/01/AMS31.JPG",
+        "dies/01/AMS32.JPG",
+        "dies/01/AMS33.JPG",
+        "dies/01/AMS34.JPG",
+        "dies/01/AMS35.JPG",
+        "dies/01/AMS36.JPG",
+        "dies/01/AMS37.JPG",
+        "dies/01/AMS38.JPG",
+        "dies/01/AMS39.JPG",
+        "dies/01/AMS40.JPG",
+        "dies/01/AMS41.JPG",
+        "dies/01/AMS42.JPG",
+        "dies/01/AMS43.JPG",
+        "dies/01/AMS44.JPG",
+        "dies/01/AMS45.JPG",
+        "dies/01/AMS46.JPG",
+        "dies/01/AMS47.JPG",
+        "dies/01/AMS48.JPG"
+      ]  
+    }  
   }
 }
